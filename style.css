@@ -2,7 +2,7 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  font-family: Arial, sans-serif;
+  font-family: Arial,'Times New Roman', Times, serif;
 }
 
 body {
@@ -10,7 +10,7 @@ body {
   justify-content: center;
   align-items: center;
   height: 100vh;
-  background-color: #f4f6f8;
+  background-color: #090a47;
 }
 
 .oyun-kapsayici {
@@ -21,17 +21,17 @@ body {
 .ust-bilgi {
   display: flex;
   justify-content: space-between;
-  margin-bottom: 10px;
-  font-size: 18px;
-  color: #333;
+  margin-bottom: 13px;
+  font-size: 20px;
+  color: #e4e4e4;
 }
 
 #oyun-alani {
   position: relative;
   width: 100%;
   height: 280px;
-  background-color: #ffffff;
-  border: 3px solid #2c3e50;
+  background-color: rgba(181, 173, 173, 0.932);
+  border: 3px solid #092542;
   border-bottom: 6px solid #2c3e50;
   overflow: hidden;
   cursor: pointer;
@@ -39,7 +39,7 @@ body {
 
 #cop-adam {
   position: absolute;
-  left: 60px;
+  left: 75px;
   bottom: 0px;
   width: 30px;
   height: 65px;
@@ -65,7 +65,7 @@ body {
   top: 24px;
   width: 14px;
   height: 3px;
-  background-color: #111;
+  background-color: #000000;
 }
 
 .kol-sol {
@@ -83,7 +83,7 @@ body {
   bottom: 0;
   width: 3px;
   height: 22px;
-  background-color: #111;
+  background-color: #000000;
 }
 
 .bacak-sol {
@@ -103,14 +103,14 @@ body {
   height: 0;
   border-left: 14px solid transparent;
   border-right: 14px solid transparent;
-  border-bottom: 34px solid #981203;
+  border-bottom: 34px solid #001fce;
 }
 
 
 #oyun-bitti {
   position: absolute;
   inset: 0;
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(181, 173, 173, 0.932);
   display: flex;
   flex-direction: column;
   justify-content: center;
