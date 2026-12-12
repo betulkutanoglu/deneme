@@ -1,4 +1,4 @@
-## Deneme Projesi
+## Git geliştirmek için Deneme Projesi
 
 Git ve GitHub temel komutlarını test etmek için oluşturulmuş deneme deposudur.
 
